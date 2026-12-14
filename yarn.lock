@@ -1356,11 +1356,9 @@
 
 "@bsky.app/bottom-sheet@link:./modules/bottom-sheet":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-background-notification-handler@link:./modules/expo-background-notification-handler":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-dynamic-app-icon@^1.8.5":
   version "1.8.5"
@@ -1372,7 +1370,6 @@
 
 "@bsky.app/expo-emoji-picker@link:./modules/expo-emoji-picker":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-guess-language@^0.2.8":
   version "0.2.8"
@@ -1388,11 +1385,9 @@
 
 "@bsky.app/expo-orbis-gif-view@link:./modules/expo-orbis-gif-view":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-orbis-swiss-army@link:./modules/expo-orbis-swiss-army":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/expo-scroll-edge-effect@^0.1.10":
   version "0.1.10"
@@ -1413,7 +1408,6 @@
 
 "@bsky.app/react-native-scroll-forwarder@link:./modules/react-native-scroll-forwarder":
   version "0.0.0"
-  uid ""
 
 "@bsky.app/react-native-uitextview@^2.7.1":
   version "2.7.1"
@@ -5528,10 +5522,10 @@ basic-auth@~2.0.1:
   dependencies:
     safe-buffer "5.1.2"
 
-bcp-47-match@^2.0.3:
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/bcp-47-match/-/bcp-47-match-2.0.3.tgz#603226f6e5d3914a581408be33b28a53144b09d0"
-  integrity sha512-JtTezzbAibu8G0R9op9zb3vcWZd9JF6M0xOYGPn0fNCd7wOpRB1mU2mH9T8gaBGbAAyIIVgB2G7xG0GP98zMAQ==
+bcp-47-match@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/bcp-47-match/-/bcp-47-match-3.0.0.tgz#2c4a32d7c019de009c9fc047f4e499a7c703df2f"
+  integrity sha512-uwPxc1+D4ARZZXFRL5PDUv4QwUXVTXM58FarV9lL0I1iOmSBqWEaRyjxYHtDAb5ine+cOmX2WxqJAz1JRQ8yyQ==
 
 bcp-47@^2.1.0:
   version "2.1.1"
@@ -6801,7 +6795,6 @@ escodegen@^2.0.0:
 
 "eslint-plugin-bsky-internal@link:lint-rules":
   version "0.0.0"
-  uid ""
 
 eslint-plugin-react-native-a11y@^3.5.1:
   version "3.5.1"

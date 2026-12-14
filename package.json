@@ -169,7 +169,7 @@
     "array.prototype.findlastindex": "^1.2.6",
     "babel-plugin-transform-remove-console": "^6.9.4",
     "bcp-47": "^2.1.0",
-    "bcp-47-match": "^2.0.3",
+    "bcp-47-match": "^3.0.0",
     "bidi-js": "^1.0.3",
     "date-fns": "^4.4.0",
     "email-validator": "^2.0.4",
